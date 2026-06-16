@@ -1,0 +1,73 @@
+{
+  "name": "leetcode-edge-predictor",
+  "displayName": "LeetCode Edge Case Predictor",
+  "description": "AI-powered edge case prediction for LeetCode solutions using Google Gemini.",
+  "version": "1.0.0",
+  "publisher": "leetcode-predictor",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters",
+    "Education"
+  ],
+  "keywords": [
+    "leetcode",
+    "edge cases",
+    "AI",
+    "gemini",
+    "algorithms",
+    "competitive programming"
+  ],
+  "icon": "images/icon.png",
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "leetcode-predictor.analyze",
+        "title": "Predict LeetCode Edge Cases",
+        "category": "LeetCode Predictor",
+        "icon": "$(beaker)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "leetcode-predictor.analyze",
+          "when": "editorHasSelection || editorTextFocus",
+          "group": "navigation"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "leetcode-predictor.analyze",
+        "key": "ctrl+shift+e",
+        "mac": "cmd+shift+e",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "eslint": "^8.57.1",
+    "typescript": "^5.3.0"
+  },
+  "overrides": {
+    "minimatch": "^10.2.5"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}

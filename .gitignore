@@ -1,0 +1,53 @@
+# ================================
+# SECRETS — never commit these
+# ================================
+backend/.env
+.env
+*.env
+
+# ================================
+# Python / Backend
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.log
+
+# ================================
+# VS Code Extension / Node
+# ================================
+extension/node_modules/
+extension/out/
+extension/*.vsix
+
+# ================================
+# VS Code editor files
+# ================================
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.log
+
+# ================================
+# OS junk
+# ================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ================================
+# Misc
+# ================================
+*.zip
